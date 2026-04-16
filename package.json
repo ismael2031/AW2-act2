@@ -1,0 +1,8 @@
+{
+  "name": "aw2-act2",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.mjs"
+  }
+}
